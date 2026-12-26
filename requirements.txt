@@ -1,0 +1,10 @@
+# 正大杯机器学习建模依赖（pip install -r requirements.txt）
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+# xgboost  # 可选，需要时再装
+jupyter
+ipykernel

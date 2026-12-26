@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== 正大杯机器学习项目自定义 =====
+# 原始问卷/原始数据不上传 GitHub（processed 下的小样本结果可自行提交）
+data/raw/
+# 训练好的模型权重文件不上传
+models/
+*.pkl
+*.joblib
+*.sav
+# 临时导出
+outputs/tmp/
